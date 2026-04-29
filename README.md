@@ -2,6 +2,9 @@
 
 A warm, considered design system for **Linden Health** — an ambient clinical scribe that turns doctor-patient conversations into verified SOAP notes. Every AI-generated claim is traceable to what the patient actually said.
 
+<img width="1265" height="732" alt="LindenDoc4" src="https://github.com/user-attachments/assets/d9c7244f-e8ab-4cad-b2b0-713cfc7bf33a" />
+
+
 ## Tech stack
 
 | Layer | Technology |
@@ -34,6 +37,13 @@ The product doctors use during and after a visit.
 
 Key interactions: clicking an underlined evidence span opens a recording popover with the source quote and a playable audio clip. The VoiceRecorder shows live amplitude bars, amber highlight bands for key moments, and grows as the session progresses.
 
+<img width="1419" height="731" alt="LindenDoc2" src="https://github.com/user-attachments/assets/a373aac2-e49a-4e0c-a4b0-33ac740ac3e3" />
+
+<img width="1429" height="727" alt="LindenDoc1" src="https://github.com/user-attachments/assets/695b697c-6906-40cc-bdbc-96640ffd236e" />
+
+<img width="1267" height="733" alt="LindenDoc3" src="https://github.com/user-attachments/assets/1979fdab-7efe-4fea-b77f-28565e99da8b" />
+
+
 ### Designer app `/designer`
 
 An internal AI-powered design tooling environment.
@@ -46,6 +56,9 @@ An internal AI-powered design tooling environment.
 | `/designer/tokens` | Token editor — tweak brand color, radius, type scale |
 
 The canvas uses the Anthropic API to generate structured component specs (patient cards, stats grids, lab results, timelines, forms) rendered instantly in the preview pane with Desktop / Tablet / Mobile viewports.
+
+<img width="1506" height="731" alt="LindenDesigner1" src="https://github.com/user-attachments/assets/e9dd2fe0-0315-4510-98f4-57a0d46009eb" />
+
 
 ---
 
@@ -85,6 +98,9 @@ All design tokens are CSS custom properties defined in `app/globals.css`.
 ### Clinical components — `components/clinician/`
 
 `EvidenceSpanWithPopover`, `SoapEditor`, `SoapCardPreview` — evidence spans with inline recording popovers (portal-based, click-outside aware, simulated audio player).
+
+<img width="1095" height="732" alt="LindenDesigner2" src="https://github.com/user-attachments/assets/a8860a2a-caa2-4df1-91bf-463df3538a7f" />
+
 
 ---
 
