@@ -107,8 +107,3 @@ All design tokens are CSS custom properties defined in `app/globals.css`.
 ## Brand
 
 Warm walnut and terracotta on bone-white paper. Newsreader serif for prose, Abridge for UI, Plex Mono for metadata. Single terracotta accent, used sparingly. Every AI claim earns its citation.
-
-
-```
-ANTHROPIC_API_KEY=sk-ant-...
-```
